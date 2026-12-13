@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#0A0A1A" />
+    <link rel="icon" href="data:," />
+    <title>SPARK Blocks</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <script type="module" crossorigin src="./assets/index-C6XSnttZ.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B2_1v5hr.css">
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+
+    <header class="hud">
+      <div class="hud-side">
+        <div class="caption">BEST</div>
+        <div id="best" class="best">0</div>
+        <button id="btn-sound" class="icon-btn" aria-label="Sound">🔊</button>
+      </div>
+      <div class="hud-center">
+        <div id="score" class="score">0</div>
+        <div id="combo" class="combo"></div>
+      </div>
+      <div class="hud-side hud-right">
+        <button id="btn-spark" class="spark-btn" disabled aria-label="Spark">⚡</button>
+        <div class="charge"><div id="charge-fill" class="charge-fill"></div></div>
+        <div class="caption caption-sm">SPARK</div>
+      </div>
+    </header>
+
+    <div id="hint" class="hint" hidden>
+      Drag blocks onto the board.<br />Link <span class="y">＋</span> to
+      <span class="y">◯</span> through blocks for a <b>CIRCUIT</b>!
+    </div>
+    <div id="spark-tip" class="tip" hidden></div>
+
+    <div id="spark-bar" class="spark-bar" hidden>
+      <div id="spark-bar-text" class="spark-bar-text"></div>
+      <div class="spark-bar-actions">
+        <button id="btn-spark-cancel" class="btn btn-small">✕ CANCEL</button>
+        <button id="btn-spark-zap" class="btn btn-small btn-zap" disabled>⚡ ZAP</button>
+      </div>
+    </div>
+
+    <div id="over" class="overlay" hidden>
+      <div class="panel">
+        <div class="h1">NO MOVES</div>
+        <div class="caption">SCORE</div>
+        <div id="over-score" class="over-score">0</div>
+        <div id="over-best" class="over-best"></div>
+        <button id="btn-continue" class="btn btn-primary">
+          ▶ CONTINUE <small>watch ad</small>
+        </button>
+        <button id="btn-restart" class="btn">PLAY AGAIN</button>
+      </div>
+    </div>
+
+  </body>
+</html>
