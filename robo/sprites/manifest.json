@@ -1,0 +1,664 @@
+{
+ "tileW": 128,
+ "scale": 2,
+ "proj": {
+  "x": [
+   63.99999890468665,
+   31.999999452343324
+  ],
+  "y": [
+   63.99999890468665,
+   -31.999999452343324
+  ],
+  "z": [
+   -0.0,
+   -78.38367575701001
+  ]
+ },
+ "sprites": {
+  "player_S": {
+   "file": "player_S.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "player_E": {
+   "file": "player_E.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "player_N": {
+   "file": "player_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "player_W": {
+   "file": "player_W.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_rust_S": {
+   "file": "customer_rust_S.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_rust_E": {
+   "file": "customer_rust_E.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_rust_N": {
+   "file": "customer_rust_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_rust_W": {
+   "file": "customer_rust_W.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_blue_S": {
+   "file": "customer_blue_S.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_blue_E": {
+   "file": "customer_blue_E.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_blue_N": {
+   "file": "customer_blue_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_blue_W": {
+   "file": "customer_blue_W.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_green_S": {
+   "file": "customer_green_S.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_green_E": {
+   "file": "customer_green_E.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_green_N": {
+   "file": "customer_green_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_green_W": {
+   "file": "customer_green_W.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "helper_S": {
+   "file": "helper_S.png",
+   "w": 128,
+   "h": 160,
+   "ax": 64,
+   "ay": 136
+  },
+  "helper_E": {
+   "file": "helper_E.png",
+   "w": 128,
+   "h": 160,
+   "ax": 64,
+   "ay": 136
+  },
+  "helper_N": {
+   "file": "helper_N.png",
+   "w": 128,
+   "h": 160,
+   "ax": 64,
+   "ay": 136
+  },
+  "helper_W": {
+   "file": "helper_W.png",
+   "w": 128,
+   "h": 160,
+   "ax": 64,
+   "ay": 136
+  },
+  "machine_bolt": {
+   "file": "machine_bolt.png",
+   "w": 192,
+   "h": 224,
+   "ax": 96,
+   "ay": 168
+  },
+  "machine_battery": {
+   "file": "machine_battery.png",
+   "w": 192,
+   "h": 224,
+   "ax": 96,
+   "ay": 168
+  },
+  "machine_paint": {
+   "file": "machine_paint.png",
+   "w": 192,
+   "h": 224,
+   "ax": 96,
+   "ay": 168
+  },
+  "bench": {
+   "file": "bench.png",
+   "w": 192,
+   "h": 192,
+   "ax": 96,
+   "ay": 136
+  },
+  "part_bolt": {
+   "file": "part_bolt.png",
+   "w": 48,
+   "h": 48,
+   "ax": 24,
+   "ay": 40
+  },
+  "part_battery": {
+   "file": "part_battery.png",
+   "w": 48,
+   "h": 48,
+   "ax": 24,
+   "ay": 40
+  },
+  "part_paint": {
+   "file": "part_paint.png",
+   "w": 48,
+   "h": 48,
+   "ax": 24,
+   "ay": 40
+  },
+  "coin": {
+   "file": "coin.png",
+   "w": 48,
+   "h": 48,
+   "ax": 24,
+   "ay": 36
+  },
+  "tile": {
+   "file": "tile.png",
+   "w": 128,
+   "h": 96,
+   "ax": 64,
+   "ay": 48
+  },
+  "trash": {
+   "file": "trash.png",
+   "w": 112,
+   "h": 144,
+   "ax": 56,
+   "ay": 112
+  },
+  "customer_rust_fixed_S": {
+   "file": "customer_rust_fixed_S.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_rust_fixed_E": {
+   "file": "customer_rust_fixed_E.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_rust_fixed_N": {
+   "file": "customer_rust_fixed_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_rust_fixed_W": {
+   "file": "customer_rust_fixed_W.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_rust_bolt_N": {
+   "file": "customer_rust_bolt_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160,
+   "sockets": [
+    [
+     70.0,
+     123.2
+    ],
+    [
+     60.9,
+     118.6
+    ],
+    [
+     51.7,
+     114.0
+    ]
+   ]
+  },
+  "customer_rust_battery_N": {
+   "file": "customer_rust_battery_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160,
+   "sockets": [
+    [
+     70.0,
+     128.3
+    ],
+    [
+     60.9,
+     123.7
+    ],
+    [
+     51.7,
+     119.1
+    ]
+   ]
+  },
+  "customer_rust_paint_N": {
+   "file": "customer_rust_paint_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160,
+   "sockets": [
+    [
+     70.0,
+     123.2
+    ],
+    [
+     60.9,
+     118.6
+    ],
+    [
+     51.7,
+     114.0
+    ]
+   ]
+  },
+  "customer_blue_fixed_S": {
+   "file": "customer_blue_fixed_S.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_blue_fixed_E": {
+   "file": "customer_blue_fixed_E.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_blue_fixed_N": {
+   "file": "customer_blue_fixed_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_blue_fixed_W": {
+   "file": "customer_blue_fixed_W.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_blue_bolt_N": {
+   "file": "customer_blue_bolt_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160,
+   "sockets": [
+    [
+     70.0,
+     123.2
+    ],
+    [
+     60.9,
+     118.6
+    ],
+    [
+     51.7,
+     114.0
+    ]
+   ]
+  },
+  "customer_blue_battery_N": {
+   "file": "customer_blue_battery_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160,
+   "sockets": [
+    [
+     70.0,
+     128.3
+    ],
+    [
+     60.9,
+     123.7
+    ],
+    [
+     51.7,
+     119.1
+    ]
+   ]
+  },
+  "customer_blue_paint_N": {
+   "file": "customer_blue_paint_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160,
+   "sockets": [
+    [
+     70.0,
+     123.2
+    ],
+    [
+     60.9,
+     118.6
+    ],
+    [
+     51.7,
+     114.0
+    ]
+   ]
+  },
+  "customer_green_fixed_S": {
+   "file": "customer_green_fixed_S.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_green_fixed_E": {
+   "file": "customer_green_fixed_E.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_green_fixed_N": {
+   "file": "customer_green_fixed_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_green_fixed_W": {
+   "file": "customer_green_fixed_W.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "customer_green_bolt_N": {
+   "file": "customer_green_bolt_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160,
+   "sockets": [
+    [
+     70.0,
+     123.2
+    ],
+    [
+     60.9,
+     118.6
+    ],
+    [
+     51.7,
+     114.0
+    ]
+   ]
+  },
+  "customer_green_battery_N": {
+   "file": "customer_green_battery_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160,
+   "sockets": [
+    [
+     70.0,
+     128.3
+    ],
+    [
+     60.9,
+     123.7
+    ],
+    [
+     51.7,
+     119.1
+    ]
+   ]
+  },
+  "customer_green_paint_N": {
+   "file": "customer_green_paint_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160,
+   "sockets": [
+    [
+     70.0,
+     123.2
+    ],
+    [
+     60.9,
+     118.6
+    ],
+    [
+     51.7,
+     114.0
+    ]
+   ]
+  },
+  "wall_x": {
+   "file": "wall_x.png",
+   "w": 128,
+   "h": 192,
+   "ax": 56,
+   "ay": 168
+  },
+  "wall_x_toolboard": {
+   "file": "wall_x_toolboard.png",
+   "w": 128,
+   "h": 192,
+   "ax": 56,
+   "ay": 168
+  },
+  "wall_x_shelf": {
+   "file": "wall_x_shelf.png",
+   "w": 128,
+   "h": 192,
+   "ax": 56,
+   "ay": 168
+  },
+  "wall_x_poster": {
+   "file": "wall_x_poster.png",
+   "w": 128,
+   "h": 192,
+   "ax": 56,
+   "ay": 168
+  },
+  "wall_x_window": {
+   "file": "wall_x_window.png",
+   "w": 128,
+   "h": 192,
+   "ax": 56,
+   "ay": 168
+  },
+  "wall_x_charge": {
+   "file": "wall_x_charge.png",
+   "w": 128,
+   "h": 192,
+   "ax": 56,
+   "ay": 168
+  },
+  "wall_x_charge_cables": {
+   "file": "wall_x_charge_cables.png",
+   "w": 128,
+   "h": 192,
+   "ax": 56,
+   "ay": 168
+  },
+  "wall_y": {
+   "file": "wall_y.png",
+   "w": 128,
+   "h": 192,
+   "ax": 72,
+   "ay": 168
+  },
+  "wall_y_window": {
+   "file": "wall_y_window.png",
+   "w": 128,
+   "h": 192,
+   "ax": 72,
+   "ay": 168
+  },
+  "wall_y_door": {
+   "file": "wall_y_door.png",
+   "w": 128,
+   "h": 192,
+   "ax": 72,
+   "ay": 168
+  },
+  "wall_y_shelf": {
+   "file": "wall_y_shelf.png",
+   "w": 128,
+   "h": 192,
+   "ax": 72,
+   "ay": 168
+  },
+  "wall_post": {
+   "file": "wall_post.png",
+   "w": 64,
+   "h": 192,
+   "ax": 36,
+   "ay": 168
+  },
+  "divider": {
+   "file": "divider.png",
+   "w": 128,
+   "h": 96,
+   "ax": 64,
+   "ay": 56
+  },
+  "tile_grate": {
+   "file": "tile_grate.png",
+   "w": 128,
+   "h": 96,
+   "ax": 64,
+   "ay": 48
+  },
+  "tile_street": {
+   "file": "tile_street.png",
+   "w": 128,
+   "h": 96,
+   "ax": 64,
+   "ay": 48
+  },
+  "pod": {
+   "file": "pod.png",
+   "w": 192,
+   "h": 176,
+   "ax": 96,
+   "ay": 120
+  },
+  "pod_rust": {
+   "file": "pod_rust.png",
+   "w": 192,
+   "h": 176,
+   "ax": 96,
+   "ay": 120
+  },
+  "pod_blue": {
+   "file": "pod_blue.png",
+   "w": 192,
+   "h": 176,
+   "ax": 96,
+   "ay": 120
+  },
+  "pod_green": {
+   "file": "pod_green.png",
+   "w": 192,
+   "h": 176,
+   "ax": 96,
+   "ay": 120
+  },
+  "mechanic_S": {
+   "file": "mechanic_S.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "mechanic_E": {
+   "file": "mechanic_E.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "mechanic_N": {
+   "file": "mechanic_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "mechanic_W": {
+   "file": "mechanic_W.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  }
+ }
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="theme-color" content="#DDE6F0" />
+    <link rel="icon" href="data:," />
+    <title>Robo Fix Shop</title>
+    <script type="module" crossorigin src="./assets/index-CW8Fy6sc.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-Cd2Omn53.css">
+  </head>
+  <body>
+    <canvas id="game"></canvas>
+
+    <header class="hud">
+      <button id="btn-sound" class="icon-btn" aria-label="Sound">🔊</button>
+      <div class="money"><span class="coin"></span><span id="money">0</span></div>
+      <div class="hud-spacer"></div>
+    </header>
+
+    <div id="hint" class="hint" hidden>Drag anywhere to move · Bring parts to broken robots</div>
+    <div id="loading" class="loading">Loading…</div>
+
+    <div id="offline" class="overlay" hidden>
+      <div class="panel">
+        <div class="panel-title">Welcome back!</div>
+        <div class="panel-text">Your helpers kept fixing robots</div>
+        <div class="panel-amount"><span class="coin"></span><span id="offline-amount">0</span></div>
+        <button id="btn-collect" class="btn">COLLECT</button>
+      </div>
+    </div>
+
+  </body>
+</html>
