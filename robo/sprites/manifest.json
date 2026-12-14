@@ -736,6 +736,125 @@
    "h": 96,
    "ax": 64,
    "ay": 48
+  },
+  "customer_rust_chip_N": {
+   "file": "customer_rust_chip_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160,
+   "sockets": [
+    [
+     70.0,
+     125.2
+    ],
+    [
+     60.9,
+     120.7
+    ],
+    [
+     51.7,
+     116.1
+    ]
+   ]
+  },
+  "customer_blue_chip_N": {
+   "file": "customer_blue_chip_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160,
+   "sockets": [
+    [
+     70.0,
+     125.2
+    ],
+    [
+     60.9,
+     120.7
+    ],
+    [
+     51.7,
+     116.1
+    ]
+   ]
+  },
+  "customer_green_chip_N": {
+   "file": "customer_green_chip_N.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160,
+   "sockets": [
+    [
+     70.0,
+     125.2
+    ],
+    [
+     60.9,
+     120.7
+    ],
+    [
+     51.7,
+     116.1
+    ]
+   ]
+  },
+  "wall_x_lab": {
+   "file": "wall_x_lab.png",
+   "w": 128,
+   "h": 192,
+   "ax": 56,
+   "ay": 168
+  },
+  "wall_x_lab_rack": {
+   "file": "wall_x_lab_rack.png",
+   "w": 128,
+   "h": 192,
+   "ax": 56,
+   "ay": 168
+  },
+  "wall_x_lab_board": {
+   "file": "wall_x_lab_board.png",
+   "w": 128,
+   "h": 192,
+   "ax": 56,
+   "ay": 168
+  },
+  "tile_lab": {
+   "file": "tile_lab.png",
+   "w": 128,
+   "h": 96,
+   "ax": 64,
+   "ay": 48
+  },
+  "machine_chip": {
+   "file": "machine_chip.png",
+   "w": 192,
+   "h": 224,
+   "ax": 96,
+   "ay": 168
+  },
+  "machine_wire": {
+   "file": "machine_wire.png",
+   "w": 192,
+   "h": 224,
+   "ax": 96,
+   "ay": 168
+  },
+  "part_chip": {
+   "file": "part_chip.png",
+   "w": 48,
+   "h": 48,
+   "ax": 24,
+   "ay": 40
+  },
+  "part_wire": {
+   "file": "part_wire.png",
+   "w": 48,
+   "h": 48,
+   "ax": 24,
+   "ay": 40
   }
  }
 }
