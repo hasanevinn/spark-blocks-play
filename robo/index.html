@@ -9,8 +9,8 @@
     <meta name="theme-color" content="#DDE6F0" />
     <link rel="icon" href="data:," />
     <title>Robo Fix Shop</title>
-    <script type="module" crossorigin src="./assets/index-CW8Fy6sc.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-Cd2Omn53.css">
+    <script type="module" crossorigin src="./assets/index-DvxA58Lb.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BM0OzJWf.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -20,6 +20,15 @@
       <div class="money"><span class="coin"></span><span id="money">0</span></div>
       <div class="hud-spacer"></div>
     </header>
+
+    <div id="goal" class="goal" hidden>
+      <div class="goal-row">
+        <span class="goal-label">NEXT</span>
+        <span id="goal-name" class="goal-name"></span>
+        <span id="goal-text" class="goal-text"></span>
+      </div>
+      <div class="goal-bar"><div id="goal-fill" class="goal-fill"></div></div>
+    </div>
 
     <div id="hint" class="hint" hidden>Drag anywhere to move · Bring parts to broken robots</div>
     <div id="loading" class="loading">Loading…</div>

@@ -659,6 +659,83 @@
    "h": 192,
    "ax": 80,
    "ay": 160
+  },
+  "dock": {
+   "file": "dock.png",
+   "w": 128,
+   "h": 128,
+   "ax": 64,
+   "ay": 88
+  },
+  "lamp": {
+   "file": "lamp.png",
+   "w": 96,
+   "h": 224,
+   "ax": 40,
+   "ay": 200
+  },
+  "van_teal_E": {
+   "file": "van_teal_E.png",
+   "w": 192,
+   "h": 176,
+   "ax": 96,
+   "ay": 128
+  },
+  "van_teal_W": {
+   "file": "van_teal_W.png",
+   "w": 192,
+   "h": 176,
+   "ax": 96,
+   "ay": 128
+  },
+  "van_rust_E": {
+   "file": "van_rust_E.png",
+   "w": 192,
+   "h": 176,
+   "ax": 96,
+   "ay": 128
+  },
+  "van_rust_W": {
+   "file": "van_rust_W.png",
+   "w": 192,
+   "h": 176,
+   "ax": 96,
+   "ay": 128
+  },
+  "tile_sidewalk": {
+   "file": "tile_sidewalk.png",
+   "w": 128,
+   "h": 96,
+   "ax": 64,
+   "ay": 48
+  },
+  "tile_curb": {
+   "file": "tile_curb.png",
+   "w": 128,
+   "h": 96,
+   "ax": 64,
+   "ay": 48
+  },
+  "tile_curb_far": {
+   "file": "tile_curb_far.png",
+   "w": 128,
+   "h": 96,
+   "ax": 64,
+   "ay": 48
+  },
+  "tile_road": {
+   "file": "tile_road.png",
+   "w": 128,
+   "h": 96,
+   "ax": 64,
+   "ay": 48
+  },
+  "tile_road_line": {
+   "file": "tile_road_line.png",
+   "w": 128,
+   "h": 96,
+   "ax": 64,
+   "ay": 48
   }
  }
 }
