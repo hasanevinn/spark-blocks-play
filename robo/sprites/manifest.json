@@ -988,6 +988,118 @@
    "h": 48,
    "ax": 24,
    "ay": 40
+  },
+  "wall_x_factory": {
+   "file": "wall_x_factory.png",
+   "w": 128,
+   "h": 192,
+   "ax": 56,
+   "ay": 168
+  },
+  "wall_x_factory_pipes": {
+   "file": "wall_x_factory_pipes.png",
+   "w": 128,
+   "h": 192,
+   "ax": 56,
+   "ay": 168
+  },
+  "wall_x_factory_hazard": {
+   "file": "wall_x_factory_hazard.png",
+   "w": 128,
+   "h": 192,
+   "ax": 56,
+   "ay": 168
+  },
+  "wall_y_factory": {
+   "file": "wall_y_factory.png",
+   "w": 128,
+   "h": 192,
+   "ax": 72,
+   "ay": 168
+  },
+  "tile_factory": {
+   "file": "tile_factory.png",
+   "w": 128,
+   "h": 96,
+   "ax": 64,
+   "ay": 48
+  },
+  "workbot_0_E": {
+   "file": "workbot_0_E.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "workbot_1_E": {
+   "file": "workbot_1_E.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "workbot_2_E": {
+   "file": "workbot_2_E.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "workbot_3_E": {
+   "file": "workbot_3_E.png",
+   "w": 160,
+   "h": 208,
+   "ax": 80,
+   "ay": 176
+  },
+  "station_bolt": {
+   "file": "station_bolt.png",
+   "w": 192,
+   "h": 224,
+   "ax": 96,
+   "ay": 168
+  },
+  "station_wire": {
+   "file": "station_wire.png",
+   "w": 192,
+   "h": 224,
+   "ax": 96,
+   "ay": 168
+  },
+  "station_chip": {
+   "file": "station_chip.png",
+   "w": 192,
+   "h": 224,
+   "ax": 96,
+   "ay": 168
+  },
+  "feeder": {
+   "file": "feeder.png",
+   "w": 192,
+   "h": 240,
+   "ax": 96,
+   "ay": 168
+  },
+  "truck_E": {
+   "file": "truck_E.png",
+   "w": 288,
+   "h": 256,
+   "ax": 144,
+   "ay": 168
+  },
+  "factory_building": {
+   "file": "factory_building.png",
+   "w": 768,
+   "h": 704,
+   "ax": 384,
+   "ay": 480
+  },
+  "bus_stop": {
+   "file": "bus_stop.png",
+   "w": 96,
+   "h": 224,
+   "ax": 48,
+   "ay": 184
   }
  }
 }
