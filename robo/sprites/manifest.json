@@ -17,245 +17,245 @@
  },
  "sprites": {
   "player_S": {
-   "file": "player_S.png",
+   "file": "player_S.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "player_E": {
-   "file": "player_E.png",
+   "file": "player_E.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "player_N": {
-   "file": "player_N.png",
+   "file": "player_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "player_W": {
-   "file": "player_W.png",
+   "file": "player_W.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_rust_S": {
-   "file": "customer_rust_S.png",
+   "file": "customer_rust_S.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_rust_E": {
-   "file": "customer_rust_E.png",
+   "file": "customer_rust_E.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_rust_N": {
-   "file": "customer_rust_N.png",
+   "file": "customer_rust_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_rust_W": {
-   "file": "customer_rust_W.png",
+   "file": "customer_rust_W.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_blue_S": {
-   "file": "customer_blue_S.png",
+   "file": "customer_blue_S.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_blue_E": {
-   "file": "customer_blue_E.png",
+   "file": "customer_blue_E.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_blue_N": {
-   "file": "customer_blue_N.png",
+   "file": "customer_blue_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_blue_W": {
-   "file": "customer_blue_W.png",
+   "file": "customer_blue_W.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_green_S": {
-   "file": "customer_green_S.png",
+   "file": "customer_green_S.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_green_E": {
-   "file": "customer_green_E.png",
+   "file": "customer_green_E.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_green_N": {
-   "file": "customer_green_N.png",
+   "file": "customer_green_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_green_W": {
-   "file": "customer_green_W.png",
+   "file": "customer_green_W.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "helper_S": {
-   "file": "helper_S.png",
+   "file": "helper_S.webp",
    "w": 128,
    "h": 160,
    "ax": 64,
    "ay": 136
   },
   "helper_E": {
-   "file": "helper_E.png",
+   "file": "helper_E.webp",
    "w": 128,
    "h": 160,
    "ax": 64,
    "ay": 136
   },
   "helper_N": {
-   "file": "helper_N.png",
+   "file": "helper_N.webp",
    "w": 128,
    "h": 160,
    "ax": 64,
    "ay": 136
   },
   "helper_W": {
-   "file": "helper_W.png",
+   "file": "helper_W.webp",
    "w": 128,
    "h": 160,
    "ax": 64,
    "ay": 136
   },
   "machine_bolt": {
-   "file": "machine_bolt.png",
+   "file": "machine_bolt.webp",
    "w": 192,
    "h": 224,
    "ax": 96,
    "ay": 168
   },
   "machine_battery": {
-   "file": "machine_battery.png",
+   "file": "machine_battery.webp",
    "w": 192,
    "h": 224,
    "ax": 96,
    "ay": 168
   },
   "machine_paint": {
-   "file": "machine_paint.png",
+   "file": "machine_paint.webp",
    "w": 192,
    "h": 224,
    "ax": 96,
    "ay": 168
   },
   "bench": {
-   "file": "bench.png",
+   "file": "bench.webp",
    "w": 192,
    "h": 192,
    "ax": 96,
    "ay": 136
   },
   "part_bolt": {
-   "file": "part_bolt.png",
+   "file": "part_bolt.webp",
    "w": 48,
    "h": 48,
    "ax": 24,
    "ay": 40
   },
   "part_battery": {
-   "file": "part_battery.png",
+   "file": "part_battery.webp",
    "w": 48,
    "h": 48,
    "ax": 24,
    "ay": 40
   },
   "part_paint": {
-   "file": "part_paint.png",
+   "file": "part_paint.webp",
    "w": 48,
    "h": 48,
    "ax": 24,
    "ay": 40
   },
   "coin": {
-   "file": "coin.png",
+   "file": "coin.webp",
    "w": 48,
    "h": 48,
    "ax": 24,
    "ay": 36
   },
   "tile": {
-   "file": "tile.png",
+   "file": "tile.webp",
    "w": 128,
    "h": 96,
    "ax": 64,
    "ay": 48
   },
   "trash": {
-   "file": "trash.png",
+   "file": "trash.webp",
    "w": 112,
    "h": 144,
    "ax": 56,
    "ay": 112
   },
   "customer_rust_fixed_S": {
-   "file": "customer_rust_fixed_S.png",
+   "file": "customer_rust_fixed_S.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_rust_fixed_E": {
-   "file": "customer_rust_fixed_E.png",
+   "file": "customer_rust_fixed_E.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_rust_fixed_N": {
-   "file": "customer_rust_fixed_N.png",
+   "file": "customer_rust_fixed_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_rust_fixed_W": {
-   "file": "customer_rust_fixed_W.png",
+   "file": "customer_rust_fixed_W.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_rust_bolt_N": {
-   "file": "customer_rust_bolt_N.png",
+   "file": "customer_rust_bolt_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
@@ -276,7 +276,7 @@
    ]
   },
   "customer_rust_battery_N": {
-   "file": "customer_rust_battery_N.png",
+   "file": "customer_rust_battery_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
@@ -297,7 +297,7 @@
    ]
   },
   "customer_rust_paint_N": {
-   "file": "customer_rust_paint_N.png",
+   "file": "customer_rust_paint_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
@@ -318,35 +318,35 @@
    ]
   },
   "customer_blue_fixed_S": {
-   "file": "customer_blue_fixed_S.png",
+   "file": "customer_blue_fixed_S.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_blue_fixed_E": {
-   "file": "customer_blue_fixed_E.png",
+   "file": "customer_blue_fixed_E.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_blue_fixed_N": {
-   "file": "customer_blue_fixed_N.png",
+   "file": "customer_blue_fixed_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_blue_fixed_W": {
-   "file": "customer_blue_fixed_W.png",
+   "file": "customer_blue_fixed_W.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_blue_bolt_N": {
-   "file": "customer_blue_bolt_N.png",
+   "file": "customer_blue_bolt_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
@@ -367,7 +367,7 @@
    ]
   },
   "customer_blue_battery_N": {
-   "file": "customer_blue_battery_N.png",
+   "file": "customer_blue_battery_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
@@ -388,7 +388,7 @@
    ]
   },
   "customer_blue_paint_N": {
-   "file": "customer_blue_paint_N.png",
+   "file": "customer_blue_paint_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
@@ -409,35 +409,35 @@
    ]
   },
   "customer_green_fixed_S": {
-   "file": "customer_green_fixed_S.png",
+   "file": "customer_green_fixed_S.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_green_fixed_E": {
-   "file": "customer_green_fixed_E.png",
+   "file": "customer_green_fixed_E.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_green_fixed_N": {
-   "file": "customer_green_fixed_N.png",
+   "file": "customer_green_fixed_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_green_fixed_W": {
-   "file": "customer_green_fixed_W.png",
+   "file": "customer_green_fixed_W.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "customer_green_bolt_N": {
-   "file": "customer_green_bolt_N.png",
+   "file": "customer_green_bolt_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
@@ -458,7 +458,7 @@
    ]
   },
   "customer_green_battery_N": {
-   "file": "customer_green_battery_N.png",
+   "file": "customer_green_battery_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
@@ -479,7 +479,7 @@
    ]
   },
   "customer_green_paint_N": {
-   "file": "customer_green_paint_N.png",
+   "file": "customer_green_paint_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
@@ -500,245 +500,245 @@
    ]
   },
   "wall_x": {
-   "file": "wall_x.png",
+   "file": "wall_x.webp",
    "w": 128,
    "h": 192,
    "ax": 56,
    "ay": 168
   },
   "wall_x_toolboard": {
-   "file": "wall_x_toolboard.png",
+   "file": "wall_x_toolboard.webp",
    "w": 128,
    "h": 192,
    "ax": 56,
    "ay": 168
   },
   "wall_x_shelf": {
-   "file": "wall_x_shelf.png",
+   "file": "wall_x_shelf.webp",
    "w": 128,
    "h": 192,
    "ax": 56,
    "ay": 168
   },
   "wall_x_poster": {
-   "file": "wall_x_poster.png",
+   "file": "wall_x_poster.webp",
    "w": 128,
    "h": 192,
    "ax": 56,
    "ay": 168
   },
   "wall_x_window": {
-   "file": "wall_x_window.png",
+   "file": "wall_x_window.webp",
    "w": 128,
    "h": 192,
    "ax": 56,
    "ay": 168
   },
   "wall_x_charge": {
-   "file": "wall_x_charge.png",
+   "file": "wall_x_charge.webp",
    "w": 128,
    "h": 192,
    "ax": 56,
    "ay": 168
   },
   "wall_x_charge_cables": {
-   "file": "wall_x_charge_cables.png",
+   "file": "wall_x_charge_cables.webp",
    "w": 128,
    "h": 192,
    "ax": 56,
    "ay": 168
   },
   "wall_y": {
-   "file": "wall_y.png",
+   "file": "wall_y.webp",
    "w": 128,
    "h": 192,
    "ax": 72,
    "ay": 168
   },
   "wall_y_window": {
-   "file": "wall_y_window.png",
+   "file": "wall_y_window.webp",
    "w": 128,
    "h": 192,
    "ax": 72,
    "ay": 168
   },
   "wall_y_door": {
-   "file": "wall_y_door.png",
+   "file": "wall_y_door.webp",
    "w": 128,
    "h": 192,
    "ax": 72,
    "ay": 168
   },
   "wall_y_shelf": {
-   "file": "wall_y_shelf.png",
+   "file": "wall_y_shelf.webp",
    "w": 128,
    "h": 192,
    "ax": 72,
    "ay": 168
   },
   "wall_post": {
-   "file": "wall_post.png",
+   "file": "wall_post.webp",
    "w": 64,
    "h": 192,
    "ax": 36,
    "ay": 168
   },
   "divider": {
-   "file": "divider.png",
+   "file": "divider.webp",
    "w": 128,
    "h": 96,
    "ax": 64,
    "ay": 56
   },
   "tile_grate": {
-   "file": "tile_grate.png",
+   "file": "tile_grate.webp",
    "w": 128,
    "h": 96,
    "ax": 64,
    "ay": 48
   },
   "tile_street": {
-   "file": "tile_street.png",
+   "file": "tile_street.webp",
    "w": 128,
    "h": 96,
    "ax": 64,
    "ay": 48
   },
   "pod": {
-   "file": "pod.png",
+   "file": "pod.webp",
    "w": 192,
    "h": 176,
    "ax": 96,
    "ay": 120
   },
   "pod_rust": {
-   "file": "pod_rust.png",
+   "file": "pod_rust.webp",
    "w": 192,
    "h": 176,
    "ax": 96,
    "ay": 120
   },
   "pod_blue": {
-   "file": "pod_blue.png",
+   "file": "pod_blue.webp",
    "w": 192,
    "h": 176,
    "ax": 96,
    "ay": 120
   },
   "pod_green": {
-   "file": "pod_green.png",
+   "file": "pod_green.webp",
    "w": 192,
    "h": 176,
    "ax": 96,
    "ay": 120
   },
   "mechanic_S": {
-   "file": "mechanic_S.png",
+   "file": "mechanic_S.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "mechanic_E": {
-   "file": "mechanic_E.png",
+   "file": "mechanic_E.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "mechanic_N": {
-   "file": "mechanic_N.png",
+   "file": "mechanic_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "mechanic_W": {
-   "file": "mechanic_W.png",
+   "file": "mechanic_W.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "dock": {
-   "file": "dock.png",
+   "file": "dock.webp",
    "w": 128,
    "h": 128,
    "ax": 64,
    "ay": 88
   },
   "lamp": {
-   "file": "lamp.png",
+   "file": "lamp.webp",
    "w": 96,
    "h": 224,
    "ax": 40,
    "ay": 200
   },
   "van_teal_E": {
-   "file": "van_teal_E.png",
+   "file": "van_teal_E.webp",
    "w": 192,
    "h": 176,
    "ax": 96,
    "ay": 128
   },
   "van_teal_W": {
-   "file": "van_teal_W.png",
+   "file": "van_teal_W.webp",
    "w": 192,
    "h": 176,
    "ax": 96,
    "ay": 128
   },
   "van_rust_E": {
-   "file": "van_rust_E.png",
+   "file": "van_rust_E.webp",
    "w": 192,
    "h": 176,
    "ax": 96,
    "ay": 128
   },
   "van_rust_W": {
-   "file": "van_rust_W.png",
+   "file": "van_rust_W.webp",
    "w": 192,
    "h": 176,
    "ax": 96,
    "ay": 128
   },
   "tile_sidewalk": {
-   "file": "tile_sidewalk.png",
+   "file": "tile_sidewalk.webp",
    "w": 128,
    "h": 96,
    "ax": 64,
    "ay": 48
   },
   "tile_curb": {
-   "file": "tile_curb.png",
+   "file": "tile_curb.webp",
    "w": 128,
    "h": 96,
    "ax": 64,
    "ay": 48
   },
   "tile_curb_far": {
-   "file": "tile_curb_far.png",
+   "file": "tile_curb_far.webp",
    "w": 128,
    "h": 96,
    "ax": 64,
    "ay": 48
   },
   "tile_road": {
-   "file": "tile_road.png",
+   "file": "tile_road.webp",
    "w": 128,
    "h": 96,
    "ax": 64,
    "ay": 48
   },
   "tile_road_line": {
-   "file": "tile_road_line.png",
+   "file": "tile_road_line.webp",
    "w": 128,
    "h": 96,
    "ax": 64,
    "ay": 48
   },
   "customer_rust_chip_N": {
-   "file": "customer_rust_chip_N.png",
+   "file": "customer_rust_chip_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
@@ -759,7 +759,7 @@
    ]
   },
   "customer_blue_chip_N": {
-   "file": "customer_blue_chip_N.png",
+   "file": "customer_blue_chip_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
@@ -780,7 +780,7 @@
    ]
   },
   "customer_green_chip_N": {
-   "file": "customer_green_chip_N.png",
+   "file": "customer_green_chip_N.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
@@ -801,119 +801,119 @@
    ]
   },
   "wall_x_lab": {
-   "file": "wall_x_lab.png",
+   "file": "wall_x_lab.webp",
    "w": 128,
    "h": 192,
    "ax": 56,
    "ay": 168
   },
   "wall_x_lab_rack": {
-   "file": "wall_x_lab_rack.png",
+   "file": "wall_x_lab_rack.webp",
    "w": 128,
    "h": 192,
    "ax": 56,
    "ay": 168
   },
   "wall_x_lab_board": {
-   "file": "wall_x_lab_board.png",
+   "file": "wall_x_lab_board.webp",
    "w": 128,
    "h": 192,
    "ax": 56,
    "ay": 168
   },
   "tile_lab": {
-   "file": "tile_lab.png",
+   "file": "tile_lab.webp",
    "w": 128,
    "h": 96,
    "ax": 64,
    "ay": 48
   },
   "machine_chip": {
-   "file": "machine_chip.png",
+   "file": "machine_chip.webp",
    "w": 192,
    "h": 224,
    "ax": 96,
    "ay": 168
   },
   "machine_wire": {
-   "file": "machine_wire.png",
+   "file": "machine_wire.webp",
    "w": 192,
    "h": 224,
    "ax": 96,
    "ay": 168
   },
   "part_chip": {
-   "file": "part_chip.png",
+   "file": "part_chip.webp",
    "w": 48,
    "h": 48,
    "ax": 24,
    "ay": 40
   },
   "part_wire": {
-   "file": "part_wire.png",
+   "file": "part_wire.webp",
    "w": 48,
    "h": 48,
    "ax": 24,
    "ay": 40
   },
   "customer_gold_S": {
-   "file": "customer_gold_S.png",
+   "file": "customer_gold_S.webp",
    "w": 160,
    "h": 208,
    "ax": 80,
    "ay": 176
   },
   "customer_gold_E": {
-   "file": "customer_gold_E.png",
+   "file": "customer_gold_E.webp",
    "w": 160,
    "h": 208,
    "ax": 80,
    "ay": 176
   },
   "customer_gold_N": {
-   "file": "customer_gold_N.png",
+   "file": "customer_gold_N.webp",
    "w": 160,
    "h": 208,
    "ax": 80,
    "ay": 176
   },
   "customer_gold_W": {
-   "file": "customer_gold_W.png",
+   "file": "customer_gold_W.webp",
    "w": 160,
    "h": 208,
    "ax": 80,
    "ay": 176
   },
   "customer_gold_fixed_S": {
-   "file": "customer_gold_fixed_S.png",
+   "file": "customer_gold_fixed_S.webp",
    "w": 160,
    "h": 208,
    "ax": 80,
    "ay": 176
   },
   "customer_gold_fixed_E": {
-   "file": "customer_gold_fixed_E.png",
+   "file": "customer_gold_fixed_E.webp",
    "w": 160,
    "h": 208,
    "ax": 80,
    "ay": 176
   },
   "customer_gold_fixed_N": {
-   "file": "customer_gold_fixed_N.png",
+   "file": "customer_gold_fixed_N.webp",
    "w": 160,
    "h": 208,
    "ax": 80,
    "ay": 176
   },
   "customer_gold_fixed_W": {
-   "file": "customer_gold_fixed_W.png",
+   "file": "customer_gold_fixed_W.webp",
    "w": 160,
    "h": 208,
    "ax": 80,
    "ay": 176
   },
   "customer_gold_vip_N": {
-   "file": "customer_gold_vip_N.png",
+   "file": "customer_gold_vip_N.webp",
    "w": 160,
    "h": 208,
    "ax": 80,
@@ -934,469 +934,469 @@
    ]
   },
   "wall_x_vip": {
-   "file": "wall_x_vip.png",
+   "file": "wall_x_vip.webp",
    "w": 128,
    "h": 192,
    "ax": 56,
    "ay": 168
   },
   "wall_x_vip_neon": {
-   "file": "wall_x_vip_neon.png",
+   "file": "wall_x_vip_neon.webp",
    "w": 128,
    "h": 192,
    "ax": 56,
    "ay": 168
   },
   "wall_x_vip_trophy": {
-   "file": "wall_x_vip_trophy.png",
+   "file": "wall_x_vip_trophy.webp",
    "w": 128,
    "h": 192,
    "ax": 56,
    "ay": 168
   },
   "tile_vip": {
-   "file": "tile_vip.png",
+   "file": "tile_vip.webp",
    "w": 128,
    "h": 96,
    "ax": 64,
    "ay": 48
   },
   "machine_panel": {
-   "file": "machine_panel.png",
+   "file": "machine_panel.webp",
    "w": 192,
    "h": 256,
    "ax": 96,
    "ay": 200
   },
   "machine_gloss": {
-   "file": "machine_gloss.png",
+   "file": "machine_gloss.webp",
    "w": 192,
    "h": 256,
    "ax": 96,
    "ay": 200
   },
   "part_panel": {
-   "file": "part_panel.png",
+   "file": "part_panel.webp",
    "w": 48,
    "h": 48,
    "ax": 24,
    "ay": 40
   },
   "part_gloss": {
-   "file": "part_gloss.png",
+   "file": "part_gloss.webp",
    "w": 48,
    "h": 48,
    "ax": 24,
    "ay": 40
   },
   "wall_x_factory": {
-   "file": "wall_x_factory.png",
+   "file": "wall_x_factory.webp",
    "w": 128,
    "h": 192,
    "ax": 56,
    "ay": 168
   },
   "wall_x_factory_pipes": {
-   "file": "wall_x_factory_pipes.png",
+   "file": "wall_x_factory_pipes.webp",
    "w": 128,
    "h": 192,
    "ax": 56,
    "ay": 168
   },
   "wall_x_factory_hazard": {
-   "file": "wall_x_factory_hazard.png",
+   "file": "wall_x_factory_hazard.webp",
    "w": 128,
    "h": 192,
    "ax": 56,
    "ay": 168
   },
   "wall_y_factory": {
-   "file": "wall_y_factory.png",
+   "file": "wall_y_factory.webp",
    "w": 128,
    "h": 192,
    "ax": 72,
    "ay": 168
   },
   "tile_factory": {
-   "file": "tile_factory.png",
+   "file": "tile_factory.webp",
    "w": 128,
    "h": 96,
    "ax": 64,
    "ay": 48
   },
   "workbot_0_E": {
-   "file": "workbot_0_E.png",
+   "file": "workbot_0_E.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "workbot_1_E": {
-   "file": "workbot_1_E.png",
+   "file": "workbot_1_E.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "workbot_2_E": {
-   "file": "workbot_2_E.png",
+   "file": "workbot_2_E.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "workbot_3_E": {
-   "file": "workbot_3_E.png",
+   "file": "workbot_3_E.webp",
    "w": 160,
    "h": 208,
    "ax": 80,
    "ay": 176
   },
   "station_bolt": {
-   "file": "station_bolt.png",
+   "file": "station_bolt.webp",
    "w": 192,
    "h": 224,
    "ax": 96,
    "ay": 168
   },
   "station_wire": {
-   "file": "station_wire.png",
+   "file": "station_wire.webp",
    "w": 192,
    "h": 224,
    "ax": 96,
    "ay": 168
   },
   "station_chip": {
-   "file": "station_chip.png",
+   "file": "station_chip.webp",
    "w": 192,
    "h": 224,
    "ax": 96,
    "ay": 168
   },
   "feeder": {
-   "file": "feeder.png",
+   "file": "feeder.webp",
    "w": 192,
    "h": 240,
    "ax": 96,
    "ay": 168
   },
   "truck_E": {
-   "file": "truck_E.png",
+   "file": "truck_E.webp",
    "w": 288,
    "h": 256,
    "ax": 144,
    "ay": 168
   },
   "factory_building": {
-   "file": "factory_building.png",
+   "file": "factory_building.webp",
    "w": 768,
    "h": 704,
    "ax": 384,
    "ay": 480
   },
   "bus_stop": {
-   "file": "bus_stop.png",
+   "file": "bus_stop.webp",
    "w": 96,
    "h": 224,
    "ax": 48,
    "ay": 184
   },
   "charger_0_W": {
-   "file": "charger_0_W.png",
+   "file": "charger_0_W.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "charger_1_W": {
-   "file": "charger_1_W.png",
+   "file": "charger_1_W.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "charger_2_W": {
-   "file": "charger_2_W.png",
+   "file": "charger_2_W.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "charger_3_W": {
-   "file": "charger_3_W.png",
+   "file": "charger_3_W.webp",
    "w": 160,
    "h": 208,
    "ax": 80,
    "ay": 176
   },
   "station_battery": {
-   "file": "station_battery.png",
+   "file": "station_battery.webp",
    "w": 192,
    "h": 224,
    "ax": 96,
    "ay": 168
   },
   "station_panel": {
-   "file": "station_panel.png",
+   "file": "station_panel.webp",
    "w": 192,
    "h": 224,
    "ax": 96,
    "ay": 168
   },
   "truck_N": {
-   "file": "truck_N.png",
+   "file": "truck_N.webp",
    "w": 288,
    "h": 256,
    "ax": 144,
    "ay": 168
   },
   "workbot_gold_0_E": {
-   "file": "workbot_gold_0_E.png",
+   "file": "workbot_gold_0_E.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "workbot_gold_1_E": {
-   "file": "workbot_gold_1_E.png",
+   "file": "workbot_gold_1_E.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "workbot_gold_2_E": {
-   "file": "workbot_gold_2_E.png",
+   "file": "workbot_gold_2_E.webp",
    "w": 160,
    "h": 192,
    "ax": 80,
    "ay": 160
   },
   "workbot_gold_3_E": {
-   "file": "workbot_gold_3_E.png",
+   "file": "workbot_gold_3_E.webp",
    "w": 160,
    "h": 208,
    "ax": 80,
    "ay": 176
   },
   "acc_tophat_S": {
-   "file": "acc_tophat_S.png",
+   "file": "acc_tophat_S.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_tophat_E": {
-   "file": "acc_tophat_E.png",
+   "file": "acc_tophat_E.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_tophat_N": {
-   "file": "acc_tophat_N.png",
+   "file": "acc_tophat_N.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_tophat_W": {
-   "file": "acc_tophat_W.png",
+   "file": "acc_tophat_W.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_twin_S": {
-   "file": "acc_twin_S.png",
+   "file": "acc_twin_S.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_twin_E": {
-   "file": "acc_twin_E.png",
+   "file": "acc_twin_E.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_twin_N": {
-   "file": "acc_twin_N.png",
+   "file": "acc_twin_N.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_twin_W": {
-   "file": "acc_twin_W.png",
+   "file": "acc_twin_W.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_headphones_S": {
-   "file": "acc_headphones_S.png",
+   "file": "acc_headphones_S.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_headphones_E": {
-   "file": "acc_headphones_E.png",
+   "file": "acc_headphones_E.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_headphones_N": {
-   "file": "acc_headphones_N.png",
+   "file": "acc_headphones_N.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_headphones_W": {
-   "file": "acc_headphones_W.png",
+   "file": "acc_headphones_W.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_nightcap_S": {
-   "file": "acc_nightcap_S.png",
+   "file": "acc_nightcap_S.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_nightcap_E": {
-   "file": "acc_nightcap_E.png",
+   "file": "acc_nightcap_E.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_nightcap_N": {
-   "file": "acc_nightcap_N.png",
+   "file": "acc_nightcap_N.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_nightcap_W": {
-   "file": "acc_nightcap_W.png",
+   "file": "acc_nightcap_W.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_bolt_S": {
-   "file": "acc_bolt_S.png",
+   "file": "acc_bolt_S.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_bolt_E": {
-   "file": "acc_bolt_E.png",
+   "file": "acc_bolt_E.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_bolt_N": {
-   "file": "acc_bolt_N.png",
+   "file": "acc_bolt_N.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_bolt_W": {
-   "file": "acc_bolt_W.png",
+   "file": "acc_bolt_W.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_glasses_S": {
-   "file": "acc_glasses_S.png",
+   "file": "acc_glasses_S.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_glasses_E": {
-   "file": "acc_glasses_E.png",
+   "file": "acc_glasses_E.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_glasses_N": {
-   "file": "acc_glasses_N.png",
+   "file": "acc_glasses_N.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_glasses_W": {
-   "file": "acc_glasses_W.png",
+   "file": "acc_glasses_W.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_diamond_S": {
-   "file": "acc_diamond_S.png",
+   "file": "acc_diamond_S.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_diamond_E": {
-   "file": "acc_diamond_E.png",
+   "file": "acc_diamond_E.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_diamond_N": {
-   "file": "acc_diamond_N.png",
+   "file": "acc_diamond_N.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_diamond_W": {
-   "file": "acc_diamond_W.png",
+   "file": "acc_diamond_W.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_shades_S": {
-   "file": "acc_shades_S.png",
+   "file": "acc_shades_S.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_shades_E": {
-   "file": "acc_shades_E.png",
+   "file": "acc_shades_E.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_shades_N": {
-   "file": "acc_shades_N.png",
+   "file": "acc_shades_N.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
    "ay": 64
   },
   "acc_shades_W": {
-   "file": "acc_shades_W.png",
+   "file": "acc_shades_W.webp",
    "w": 96,
    "h": 96,
    "ax": 48,
