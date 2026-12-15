@@ -1100,6 +1100,55 @@
    "h": 224,
    "ax": 48,
    "ay": 184
+  },
+  "charger_0_W": {
+   "file": "charger_0_W.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "charger_1_W": {
+   "file": "charger_1_W.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "charger_2_W": {
+   "file": "charger_2_W.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "charger_3_W": {
+   "file": "charger_3_W.png",
+   "w": 160,
+   "h": 208,
+   "ax": 80,
+   "ay": 176
+  },
+  "station_battery": {
+   "file": "station_battery.png",
+   "w": 192,
+   "h": 224,
+   "ax": 96,
+   "ay": 168
+  },
+  "station_panel": {
+   "file": "station_panel.png",
+   "w": 192,
+   "h": 224,
+   "ax": 96,
+   "ay": 168
+  },
+  "truck_N": {
+   "file": "truck_N.png",
+   "w": 288,
+   "h": 256,
+   "ax": 144,
+   "ay": 168
   }
  }
 }
