@@ -9,8 +9,8 @@
     <meta name="theme-color" content="#DDE6F0" />
     <link rel="icon" href="data:," />
     <title>Robo Fix Shop</title>
-    <script type="module" crossorigin src="./assets/index-DSLh8KQV.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DZ3xz-1B.css">
+    <script type="module" crossorigin src="./assets/index-C4OArfsu.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-CzWosuyZ.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -18,7 +18,12 @@
     <header class="hud">
       <button id="btn-sound" class="icon-btn" aria-label="Sound">🔊</button>
       <div class="money"><span class="coin"></span><span id="money">0</span></div>
-      <div class="hud-spacer"></div>
+      <div class="hud-right">
+        <button id="btn-album" class="icon-btn album-btn" aria-label="Robopedia" hidden>
+          📖<span id="album-count" class="album-count">0/12</span
+          ><span id="album-dot" class="album-dot" hidden></span>
+        </button>
+      </div>
     </header>
 
     <div class="hud-sub">
@@ -33,6 +38,14 @@
       <div id="staff" class="staff"></div>
     </div>
 
+    <div id="album-toast" class="album-toast" hidden>
+      <canvas id="album-toast-img" class="album-toast-img" width="56" height="64"></canvas>
+      <div>
+        <div class="album-toast-title">📖 NEW CARD</div>
+        <div id="album-toast-name" class="album-toast-name"></div>
+      </div>
+    </div>
+
     <div id="hint" class="hint" hidden>Drag anywhere to move · Bring parts to broken robots</div>
     <div id="loading" class="loading">Loading…</div>
 
@@ -42,6 +55,17 @@
         <div class="panel-text">Your helpers kept fixing robots</div>
         <div class="panel-amount"><span class="coin"></span><span id="offline-amount">0</span></div>
         <button id="btn-collect" class="btn">COLLECT</button>
+      </div>
+    </div>
+
+    <div id="album" class="overlay" hidden>
+      <div class="panel album-panel">
+        <div class="album-head">
+          <span class="panel-title">📖 Robopedia</span>
+          <span id="album-total" class="album-total"></span>
+          <button id="btn-album-close" class="icon-btn" aria-label="Close">✕</button>
+        </div>
+        <div id="album-sets" class="album-sets"></div>
       </div>
     </div>
 

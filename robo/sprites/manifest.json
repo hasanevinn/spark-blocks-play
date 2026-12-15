@@ -1149,6 +1149,258 @@
    "h": 256,
    "ax": 144,
    "ay": 168
+  },
+  "workbot_gold_0_E": {
+   "file": "workbot_gold_0_E.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "workbot_gold_1_E": {
+   "file": "workbot_gold_1_E.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "workbot_gold_2_E": {
+   "file": "workbot_gold_2_E.png",
+   "w": 160,
+   "h": 192,
+   "ax": 80,
+   "ay": 160
+  },
+  "workbot_gold_3_E": {
+   "file": "workbot_gold_3_E.png",
+   "w": 160,
+   "h": 208,
+   "ax": 80,
+   "ay": 176
+  },
+  "acc_tophat_S": {
+   "file": "acc_tophat_S.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_tophat_E": {
+   "file": "acc_tophat_E.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_tophat_N": {
+   "file": "acc_tophat_N.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_tophat_W": {
+   "file": "acc_tophat_W.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_twin_S": {
+   "file": "acc_twin_S.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_twin_E": {
+   "file": "acc_twin_E.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_twin_N": {
+   "file": "acc_twin_N.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_twin_W": {
+   "file": "acc_twin_W.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_headphones_S": {
+   "file": "acc_headphones_S.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_headphones_E": {
+   "file": "acc_headphones_E.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_headphones_N": {
+   "file": "acc_headphones_N.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_headphones_W": {
+   "file": "acc_headphones_W.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_nightcap_S": {
+   "file": "acc_nightcap_S.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_nightcap_E": {
+   "file": "acc_nightcap_E.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_nightcap_N": {
+   "file": "acc_nightcap_N.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_nightcap_W": {
+   "file": "acc_nightcap_W.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_bolt_S": {
+   "file": "acc_bolt_S.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_bolt_E": {
+   "file": "acc_bolt_E.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_bolt_N": {
+   "file": "acc_bolt_N.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_bolt_W": {
+   "file": "acc_bolt_W.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_glasses_S": {
+   "file": "acc_glasses_S.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_glasses_E": {
+   "file": "acc_glasses_E.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_glasses_N": {
+   "file": "acc_glasses_N.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_glasses_W": {
+   "file": "acc_glasses_W.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_diamond_S": {
+   "file": "acc_diamond_S.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_diamond_E": {
+   "file": "acc_diamond_E.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_diamond_N": {
+   "file": "acc_diamond_N.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_diamond_W": {
+   "file": "acc_diamond_W.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_shades_S": {
+   "file": "acc_shades_S.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_shades_E": {
+   "file": "acc_shades_E.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_shades_N": {
+   "file": "acc_shades_N.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
+  },
+  "acc_shades_W": {
+   "file": "acc_shades_W.png",
+   "w": 96,
+   "h": 96,
+   "ax": 48,
+   "ay": 64
   }
  }
 }
