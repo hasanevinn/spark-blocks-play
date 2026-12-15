@@ -9,8 +9,8 @@
     <meta name="theme-color" content="#DDE6F0" />
     <link rel="icon" href="data:," />
     <title>Robo Fix Shop</title>
-    <script type="module" crossorigin src="./assets/index-C4OArfsu.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-CzWosuyZ.css">
+    <script type="module" crossorigin src="./assets/index-D76LHr5Z.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-C9X_Ft0V.css">
   </head>
   <body>
     <canvas id="game"></canvas>
@@ -19,6 +19,10 @@
       <button id="btn-sound" class="icon-btn" aria-label="Sound">🔊</button>
       <div class="money"><span class="coin"></span><span id="money">0</span></div>
       <div class="hud-right">
+        <button id="btn-daily" class="icon-btn album-btn" aria-label="Daily jobs" hidden>
+          📋<span id="daily-count" class="album-count">0/3</span
+          ><span id="daily-dot" class="album-dot" hidden></span>
+        </button>
         <button id="btn-album" class="icon-btn album-btn" aria-label="Robopedia" hidden>
           📖<span id="album-count" class="album-count">0/12</span
           ><span id="album-dot" class="album-dot" hidden></span>
@@ -36,6 +40,7 @@
         <div class="goal-bar"><div id="goal-fill" class="goal-fill"></div></div>
       </div>
       <div id="staff" class="staff"></div>
+      <div id="rush" class="rush-badge" hidden></div>
     </div>
 
     <div id="album-toast" class="album-toast" hidden>
@@ -43,6 +48,14 @@
       <div>
         <div class="album-toast-title">📖 NEW CARD</div>
         <div id="album-toast-name" class="album-toast-name"></div>
+      </div>
+    </div>
+
+    <div id="daily-toast" class="album-toast" hidden>
+      <div class="daily-toast-icon" id="daily-toast-icon">✔</div>
+      <div>
+        <div class="album-toast-title" id="daily-toast-title">JOB DONE</div>
+        <div id="daily-toast-name" class="album-toast-name"></div>
       </div>
     </div>
 
@@ -66,6 +79,19 @@
           <button id="btn-album-close" class="icon-btn" aria-label="Close">✕</button>
         </div>
         <div id="album-sets" class="album-sets"></div>
+      </div>
+    </div>
+
+    <div id="daily" class="overlay" hidden>
+      <div class="panel album-panel">
+        <div class="album-head">
+          <span class="panel-title">📋 Daily Jobs</span>
+          <span id="daily-reset" class="album-total"></span>
+          <button id="btn-daily-close" class="icon-btn" aria-label="Close">✕</button>
+        </div>
+        <div id="daily-jobs" class="daily-jobs"></div>
+        <button id="btn-daily-chest" class="btn daily-chest" disabled>🎁 Finish all 3 jobs</button>
+        <div id="daily-streak" class="daily-streak"></div>
       </div>
     </div>
 
