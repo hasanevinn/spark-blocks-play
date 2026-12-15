@@ -855,6 +855,139 @@
    "h": 48,
    "ax": 24,
    "ay": 40
+  },
+  "customer_gold_S": {
+   "file": "customer_gold_S.png",
+   "w": 160,
+   "h": 208,
+   "ax": 80,
+   "ay": 176
+  },
+  "customer_gold_E": {
+   "file": "customer_gold_E.png",
+   "w": 160,
+   "h": 208,
+   "ax": 80,
+   "ay": 176
+  },
+  "customer_gold_N": {
+   "file": "customer_gold_N.png",
+   "w": 160,
+   "h": 208,
+   "ax": 80,
+   "ay": 176
+  },
+  "customer_gold_W": {
+   "file": "customer_gold_W.png",
+   "w": 160,
+   "h": 208,
+   "ax": 80,
+   "ay": 176
+  },
+  "customer_gold_fixed_S": {
+   "file": "customer_gold_fixed_S.png",
+   "w": 160,
+   "h": 208,
+   "ax": 80,
+   "ay": 176
+  },
+  "customer_gold_fixed_E": {
+   "file": "customer_gold_fixed_E.png",
+   "w": 160,
+   "h": 208,
+   "ax": 80,
+   "ay": 176
+  },
+  "customer_gold_fixed_N": {
+   "file": "customer_gold_fixed_N.png",
+   "w": 160,
+   "h": 208,
+   "ax": 80,
+   "ay": 176
+  },
+  "customer_gold_fixed_W": {
+   "file": "customer_gold_fixed_W.png",
+   "w": 160,
+   "h": 208,
+   "ax": 80,
+   "ay": 176
+  },
+  "customer_gold_vip_N": {
+   "file": "customer_gold_vip_N.png",
+   "w": 160,
+   "h": 208,
+   "ax": 80,
+   "ay": 176,
+   "sockets": [
+    [
+     70.0,
+     141.2
+    ],
+    [
+     60.9,
+     136.7
+    ],
+    [
+     51.7,
+     132.1
+    ]
+   ]
+  },
+  "wall_x_vip": {
+   "file": "wall_x_vip.png",
+   "w": 128,
+   "h": 192,
+   "ax": 56,
+   "ay": 168
+  },
+  "wall_x_vip_neon": {
+   "file": "wall_x_vip_neon.png",
+   "w": 128,
+   "h": 192,
+   "ax": 56,
+   "ay": 168
+  },
+  "wall_x_vip_trophy": {
+   "file": "wall_x_vip_trophy.png",
+   "w": 128,
+   "h": 192,
+   "ax": 56,
+   "ay": 168
+  },
+  "tile_vip": {
+   "file": "tile_vip.png",
+   "w": 128,
+   "h": 96,
+   "ax": 64,
+   "ay": 48
+  },
+  "machine_panel": {
+   "file": "machine_panel.png",
+   "w": 192,
+   "h": 256,
+   "ax": 96,
+   "ay": 200
+  },
+  "machine_gloss": {
+   "file": "machine_gloss.png",
+   "w": 192,
+   "h": 256,
+   "ax": 96,
+   "ay": 200
+  },
+  "part_panel": {
+   "file": "part_panel.png",
+   "w": 48,
+   "h": 48,
+   "ax": 24,
+   "ay": 40
+  },
+  "part_gloss": {
+   "file": "part_gloss.png",
+   "w": 48,
+   "h": 48,
+   "ax": 24,
+   "ay": 40
   }
  }
 }
